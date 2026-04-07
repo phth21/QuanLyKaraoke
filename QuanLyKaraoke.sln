@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuanLyKaraoke", "QuanLyKaraoke\QuanLyKaraoke.csproj", "{1C7759B0-29DF-4901-8FF5-D4D33A773CBB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C7759B0-29DF-4901-8FF5-D4D33A773CBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C7759B0-29DF-4901-8FF5-D4D33A773CBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C7759B0-29DF-4901-8FF5-D4D33A773CBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C7759B0-29DF-4901-8FF5-D4D33A773CBB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D35FCF1-B0C3-4463-A787-05CB5D2242B0}
+	EndGlobalSection
+EndGlobal
